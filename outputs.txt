@@ -1,0 +1,15 @@
+-----------------------------------------------------------------------------------------------------------------
+Outputs                                                                                                         
+-----------------------------------------------------------------------------------------------------------------
+Key                 ApiUrl                                                                                      
+Description         URL for invoking SubmitSurvey; copy-and-paste this into index.html                          
+Value               https://p3vnx92msf.execute-api.us-east-1.amazonaws.com/prod/submit                          
+
+Key                 FrontendBucketName                                                                          
+Description         Name of S3 for frontend files                                                               
+Value               class-survey-surveyfrontendbucket-r0o3sgdoxtfs                                              
+
+Key                 FrontendUrl                                                                                 
+Description         URL for survey web page                                                                     
+Value               http://class-survey-surveyfrontendbucket-r0o3sgdoxtfs.s3-website-us-east-1.amazonaws.com    
+-----------------------------------------------------------------------------------------------------------------
